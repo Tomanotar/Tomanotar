@@ -13,7 +13,7 @@ Desarrollador backend junior y desarrollador de juegos en Roblox. Estudiante de 
 
 - [Foro Hub](https://github.com/Tomanotar/Foro-Hub): API REST con autenticación JWT y PostgreSQL.
 - [LiterAlura](https://github.com/Tomanotar/Literalura): catálogo de libros con Spring Boot y la API Gutendex.
-- [TechMind](https://github.com/Tomanotar/G9-LATAM-TEAM-52): clasificación de contenido técnico, proyecto en equipo (finalista, Top 12 de 53).
+- [TechMind](https://github.com/Tomanotar/G9-LATAM-TEAM-52): clasificación de contenido técnico, proyecto en equipo del Hackathon ONE G9 LATAM (Oracle Next Education, Alura y No Country). Finalista, Top 21 de 75 equipos.
 - [Wizard Survival](https://github.com/Tomanotar/Wizard-Survival): juego cooperativo publicado en Roblox.
 
 ## Contacto
